@@ -58,7 +58,7 @@ void dibujar() {
   if (pantalla == 2) {
       mostrarHobbies();
   }
-  if (pantalla == 2) {
+  if (pantalla == 3 ){
       mostrarQR();
   }
   }
