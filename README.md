@@ -2,7 +2,7 @@
 
 A digital engineer ID card built with an ESP32 and a 0.96" OLED display. One button cycles through four screens, and the last one is a QR code that opens my GitHub profile.
 
-![Dino ID Card on a breadboard](media/wiring.jpg)
+![Demo: pressing the button to cycle through the screens](media/demo.gif)
 
 ## Screens
 
@@ -24,6 +24,8 @@ A digital engineer ID card built with an ESP32 and a 0.96" OLED display. One but
 | 1 | USB-A to USB-C cable |
 
 ## Wiring
+
+![Dino ID Card on a breadboard](media/wiring.jpg)
 
 | Component | Pin | ESP32 |
 |-----------|-----|-------|
